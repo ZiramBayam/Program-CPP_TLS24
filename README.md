@@ -1,10 +1,10 @@
-# Konverter Suhu C++
+# C++ Temperature Converter
 
-Program konsol yang mengonversi suhu antara Celsius, Fahrenheit, Réaumur, dan Kelvin. Pilih satuan asal dan tujuan yang berbeda dengan memasukkan `c`, `f`, `r`, atau `k`.
+A command-line program that converts temperatures between Celsius, Fahrenheit, Réaumur, and Kelvin. Choose different source and target units using `c`, `f`, `r`, or `k`.
 
 ```bash
-g++ -std=c++17 main.cpp -o konverter-suhu
-./konverter-suhu
+g++ -std=c++17 main.cpp -o temperature-converter
+./temperature-converter
 ```
 
-Proyek TLS24 oleh Ramzi Alfito Rizky, kelompok Bode.
+TLS24 project by Ramzi Alfito Rizky, Bode group.
